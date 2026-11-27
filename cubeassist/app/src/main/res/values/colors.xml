@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <color name="brand">#FF3949AB</color>
+    <color name="brand_dark">#FF283593</color>
+    <color name="accent">#FF00897B</color>
+    <color name="accent_dark">#FF00695C</color>
+
+    <color name="surface">#FFF7F7FA</color>
+    <color name="text_primary">#FF1B1B1F</color>
+    <color name="text_secondary">#FF5F6368</color>
+
+    <!-- 魔方六色 -->
+    <color name="cube_white">#FFFFFFFF</color>
+    <color name="cube_red">#FFE53935</color>
+    <color name="cube_green">#FF43A047</color>
+    <color name="cube_yellow">#FFFDD835</color>
+    <color name="cube_orange">#FFFB8C00</color>
+    <color name="cube_blue">#FF1E88E5</color>
+    <color name="cube_unknown">#FF9E9E9E</color>
+</resources>

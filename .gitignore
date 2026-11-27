@@ -1,0 +1,27 @@
+# 不需要提交的东西
+.gradle/
+build/
+app/build/
+java/build/
+.cxx/
+app/.cxx/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 我的构建/验证中间产物（.build 里含 Gradle 发行版与依赖缓存，约 840MB，可随时删）
+.build/
+.build-probe/
+.cubeassist-backup/
+upstream/
+.tmp-fake-as-project/
+
+# 工具脚本的中间产物
+tools/move-tables.json
+
+# 注意：dist/ 里的 APK 是要交付的，不要忽略

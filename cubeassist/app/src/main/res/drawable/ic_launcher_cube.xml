@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 简单的等轴测魔方图标（纯矢量，避免引入 png 资源） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 顶面 -->
+    <path
+        android:fillColor="#FFFDD835"
+        android:pathData="M54,14 L92,34 L54,54 L16,34 Z"
+        android:strokeColor="#FF283593"
+        android:strokeWidth="2" />
+    <!-- 左面 -->
+    <path
+        android:fillColor="#FF43A047"
+        android:pathData="M16,34 L54,54 L54,94 L16,74 Z"
+        android:strokeColor="#FF283593"
+        android:strokeWidth="2" />
+    <!-- 右面 -->
+    <path
+        android:fillColor="#FF1E88E5"
+        android:pathData="M54,54 L92,34 L92,74 L54,94 Z"
+        android:strokeColor="#FF283593"
+        android:strokeWidth="2" />
+    <!-- 面内格线 -->
+    <path
+        android:strokeColor="#FF283593"
+        android:strokeWidth="1.5"
+        android:pathData="M41,24 L79,44 M67,24 L29,44" />
+</vector>
