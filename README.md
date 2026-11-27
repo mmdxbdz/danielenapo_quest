@@ -1,6 +1,8 @@
 # 魔方助手（CubeAssist）—— 基于 danielenapo/Rubik-s-cube-solver 的简化改造
 
-这个仓库回答你的四步问题，并且**已经写好了一个能直接放进 Android Studio 的简化版 App**。
+仓库地址：<https://github.com/mmdxbdz/danielenapo_quest>
+
+这个仓库回答你的四步问题，并且**已经写好了一个能直接放进 Android Studio 的简化版 App**（dist/ 里还有编好的 APK）。
 
 | 你的步骤 | 去哪儿看 |
 |---|---|
